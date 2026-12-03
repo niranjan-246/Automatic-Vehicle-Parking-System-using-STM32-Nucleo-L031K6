@@ -404,6 +404,11 @@ The status of each parking slot, number of available spaces, parking condition, 
 
 ---
 
+## OUTPUT
+
+<img width="1192" height="570" alt="WhatsApp Image 2026-12-02 at 10 54 17 AM (1)" src="https://github.com/user-attachments/assets/38841f86-e3c4-4fe0-acbd-33038e47e608" />
+
+
 ## Result
 
 Thus, the **Automatic Vehicle Parking System using STM32 Nucleo-L031K6** was designed and implemented successfully. The system detected the simulated occupancy of parking slots, calculated the number of available spaces, indicated the **Parking Full** condition using the onboard LED, and displayed the parking status on the **Wokwi Serial Monitor**.
